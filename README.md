@@ -1,4 +1,4 @@
-# ⚡ SAM Hello World - AWS SAM CLI para .NET Developers
+# ⚡ AWS SAM CLI
 
 Lambda + API Gateway deployados com AWS SAM CLI.
 
@@ -77,44 +77,3 @@ Resources:
             Path: /hello
             Method: get
 ```
-
----
-
-## 🔑 Pontos-Chave
-
-### SAM vs outras ferramentas IaC
-| | SAM | CDK | Terraform |
-|---|---|---|---|
-| Foco | Serverless | Qualquer AWS | Multi-cloud |
-| Template | YAML | C# | HCL |
-| Base | CloudFormation | CloudFormation | Própria |
-
-### Workflow
-1. `sam init` — gera projeto a partir de templates
-2. `sam build` — executa `dotnet publish` + zipа
-3. `sam deploy` — faz upload para S3 + CloudFormation cria recursos
-4. `sam delete` — destrói toda a stack
-
-### `sam deploy --guided`
-Na primeira vez, salva as configurações em `samconfig.toml`. Nas próximas, usa `sam deploy --stack-name <nome>`.
-
----
-
-## 🛠️ Tecnologias
-
-- **.NET 8** - Runtime do Lambda
-- **AWS SAM CLI** - Deploy serverless
-- **AWS CloudFormation** - Orquestração de recursos
-- **Amazon API Gateway** - Endpoint HTTP
-- **AWS Lambda** - Compute serverless
-
----
-
-## 📚 Aprendizados
-
-✅ Instalar e usar o AWS SAM CLI  
-✅ Criar projeto serverless com `sam init`  
-✅ Entender o `template.yaml`  
-✅ Build e deploy com `sam build` e `sam deploy`  
-✅ Testar API Gateway gerado pelo SAM  
-✅ Destruir recursos com `sam delete`
